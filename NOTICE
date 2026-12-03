@@ -1,0 +1,14 @@
+jupyter-fs - FINOS
+Copyright 2019 - 2026 the jupyter-fs authors
+
+This product includes software developed at the Fintech Open Source Foundation (https://www.finos.org/).
+
+Dual-licensed dependencies, license selected:
+packaging (26.4): Selected Apache-2.0
+python-dateutil (2.9.0.post0): Selected BSD-3-Clause
+argon2-cffi-bindings (26.2.0), vendored libargon2: Selected Apache-2.0
+jszip (3.10.1): Selected MIT
+
+Bundled in the JupyterLab extension (share/jupyter/labextensions/jupyter-fs):
+is-in-browser (1.1.3): MIT, author Jared Anderson
+popper.js (1.16.1-lts): MIT, Copyright (c) 2016 Federico Zivolo and contributors
