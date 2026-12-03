@@ -3,5 +3,5 @@ DataLicense: CC0-1.0
 Creator: the jupyter-fs authors
 PackageName: jupyter-fs
 PackageOriginator: the jupyter-fs authors
-PackageHomePage: https://github.com/finos/jupyter-fs
+PackageHomePage: https://github.com/finos-labs/jupyter-fs
 PackageLicenseDeclared: Apache-2.0

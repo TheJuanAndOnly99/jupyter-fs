@@ -8,8 +8,8 @@ For information about maintainer responsibilities and resources, see the [FINOS 
 
 | GitHub Username | Name | Organization | Email (Optional) |
 |----------------|------|--------------|-------|
-
-<!-- To be completed by the project maintainers before the move to FINOS. One row per maintainer. -->
+| [@vidartf-jpmc](https://github.com/vidartf-jpmc) / [@vidartf](https://github.com/vidartf) | Vidar T Fauske | JP Morgan Chase | 104149412+vidartf-jpmc@users.noreply.github.com |
+| [@timkpaine](https://github.com/timkpaine) | Tim Paine | Point72 - Cubist | 3105306+timkpaine@users.noreply.github.com |
 
 ## Updating this file
 

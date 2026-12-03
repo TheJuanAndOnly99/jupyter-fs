@@ -212,35 +212,14 @@ ALternatively, you can add resource specifications alongside the basic `jupyter-
 
 Any filesystem resources specified in any server-side config file will be merged with the resources given in a user's settings.
 
-## Development
-
-See [CONTRIBUTING.md](https://github.com/finos/jupyter-fs/blob/main/.github/CONTRIBUTING.md) for the development setup, release process and guidelines.
-
-## Roadmap
-
-Planned work is tracked in the [issues](https://github.com/finos/jupyter-fs/issues) and [milestones](https://github.com/finos/jupyter-fs/milestones).
-
 ## Contributing
 
-Questions, bugs, and feature requests: open an [issue](https://github.com/finos/jupyter-fs/issues).
-
-To submit a contribution:
-
-1. Fork the repository (<https://github.com/finos/jupyter-fs/fork>).
-1. Create a branch (`git checkout -b feature/my-change`).
-1. Read the [contribution guidelines](https://github.com/finos/jupyter-fs/blob/main/.github/CONTRIBUTING.md) and the [Community Code of Conduct](https://community.finos.org/docs/governance/code-of-conduct).
-1. Commit with a DCO sign-off (`git commit -s -m "Add my change"`).
-1. Push the branch (`git push origin feature/my-change`).
-1. Open a pull request.
-
-Pull requests must follow this repository’s contribution policy. FINOS projects use **DCO** sign-off (`Signed-off-by`) and may also use a **CLA** via [EasyCLA](https://community.finos.org/docs/governance/Software-Projects/easycla). Read [FINOS Contribution Requirements](https://community.finos.org/docs/governance/Software-Projects/contribution-compliance-requirements) and the [Technical Charter](https://github.com/finos/jupyter-fs/blob/main/technical-charter.pdf) linked from [CONTRIBUTING.md](https://github.com/finos/jupyter-fs/blob/main/.github/CONTRIBUTING.md) before contributing.
-
-Questions about CLA, DCO, or EasyCLA: email [help@finos.org](mailto:help@finos.org).
+See [CONTRIBUTING.md](https://github.com/finos-labs/jupyter-fs/blob/main/.github/CONTRIBUTING.md) for the development setup, contribution process and governance.
 
 ## License
 
-Copyright 2019 - 2026 the jupyter-fs authors. See [AUTHORS](https://github.com/finos/jupyter-fs/blob/main/AUTHORS).
+Copyright 2019 the jupyter-fs authors. See [AUTHORS](https://github.com/finos-labs/jupyter-fs/blob/main/AUTHORS).
 
-Distributed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). See [LICENSE](https://github.com/finos/jupyter-fs/blob/main/LICENSE) and [NOTICE](https://github.com/finos/jupyter-fs/blob/main/NOTICE).
+Distributed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). See [LICENSE](https://github.com/finos-labs/jupyter-fs/blob/main/LICENSE) and [NOTICE](https://github.com/finos-labs/jupyter-fs/blob/main/NOTICE).
 
 SPDX-License-Identifier: [Apache-2.0](https://spdx.org/licenses/Apache-2.0)

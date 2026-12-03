@@ -2,8 +2,6 @@
 
 Thank you for your interest in contributing to jupyter-fs!
 
-If you have any questions about the contribution process, please email [help@finos.org](mailto:help@finos.org).
-
 This document describes the contribution process and governance policies of the FINOS jupyter-fs project.
 
 The project is also governed by:
@@ -189,7 +187,7 @@ jupyter lab build --minimize=False
     git push -u upstream release-v<major>.<minor>.<patch> --tags
     ```
 
-6. Open a PR for the release branch on https://github.com/finos/jupyter-fs
+6. Open a PR for the release branch on https://github.com/finos-labs/jupyter-fs
 
 ## Guidelines
 
