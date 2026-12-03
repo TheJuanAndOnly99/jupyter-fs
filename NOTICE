@@ -10,5 +10,5 @@ argon2-cffi-bindings (26.2.0), vendored libargon2: Selected Apache-2.0
 jszip (3.10.1): Selected MIT
 
 Bundled in the JupyterLab extension (share/jupyter/labextensions/jupyter-fs):
-is-in-browser (1.1.3): MIT, author Jared Anderson
-popper.js (1.16.1-lts): MIT, Copyright (c) 2016 Federico Zivolo and contributors
+is-in-browser (1.1.3): MIT
+popper.js (1.16.1-lts): MIT
