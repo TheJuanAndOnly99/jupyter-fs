@@ -1,3 +1,5 @@
+[![FINOS - Incubating](https://cdn.jsdelivr.net/gh/finos/contrib-toolbox@8ba70da9a3103e791391156355096721089c751a/images/badge-incubating.svg)](https://community.finos.org/docs/governance/lifecycle-stages/incubating)
+
 <p align="center">
 <a href="https://github.com/jpmorganchase/jupyter-fs/blob/main/docs/img/brand-icon.png?raw=true#gh-light-mode-only">
 <img src="https://github.com/jpmorganchase/jupyter-fs/raw/main/docs/img/brand-icon.png?raw=true#gh-light-mode-only" alt="jupyter-fs" width="260">
@@ -210,11 +212,14 @@ ALternatively, you can add resource specifications alongside the basic `jupyter-
 
 Any filesystem resources specified in any server-side config file will be merged with the resources given in a user's settings.
 
-## Development
+## Contributing
 
-See [CONTRIBUTING.md](https://github.com/jpmorganchase/jupyter-fs/blob/main/.github/CONTRIBUTING.md) for guidelines.
+See [CONTRIBUTING.md](https://github.com/finos-labs/jupyter-fs/blob/main/.github/CONTRIBUTING.md) for the development setup, contribution process and governance.
 
 ## License
 
-This software is licensed under the Apache 2.0 license. See the
-[LICENSE](https://github.com/jpmorganchase/jupyter-fs/blob/main/LICENSE) and [AUTHORS](https://github.com/jpmorganchase/jupyter-fs/blob/main/AUTHORS) files for details.
+Copyright 2019 the jupyter-fs authors. See [AUTHORS](https://github.com/finos-labs/jupyter-fs/blob/main/AUTHORS).
+
+Distributed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). See [LICENSE](https://github.com/finos-labs/jupyter-fs/blob/main/LICENSE) and [NOTICE](https://github.com/finos-labs/jupyter-fs/blob/main/NOTICE).
+
+SPDX-License-Identifier: [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
